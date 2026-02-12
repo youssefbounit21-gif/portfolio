@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="logo-section">
+                <h1 class="logo">NEXTEC</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">Hi ther! 👋</h2>
+                <p class="hero-subtitle">I'm Youssef BOUNIT a FullStack Web Developer</p>
+                <p class="hero-description">Expert in building scalable and modern web applications with HTML, CSS, JavaScript, PHP & Django</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+                <div class="floating-shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About <span class="title-accent">Me</span></h2>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p class="fade-in-text">I'm a passionate FullStack Web Developer with expertise in both frontend and backend technologies. Specialized in creating complete web solutions using modern frameworks and best practices.</p>
+                <div class="skills">
+                    <h3 class="skills-title">Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 88%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Django (Python)</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-title">
+            <h2>My <span class="title-accent">Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('asset/images/project-1.svg'); background-size: cover; background-position: center;">
+                    <div class="project-overlay">
+                        <p>Advanced Django Blog with Comments & Analytics</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">grid</h3>
+                    <p class="project-description">Full-stack project with user authentication, rich text editor, comment system, and analytics dashboard. Includes SEO optimization and social sharing features.</p>
+                    <div class="project-tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a target="_blank" href="https://youssef6bounit.github.io/foodelover/" class="btn-link">View project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('asset/images/project-2.svg'); background-size: cover; background-position: center;">
+                    <div class="project-overlay">
+                        <p>Full-Featured Shopping Experience with Payment Gateway</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">adobe landing page</h3>
+                    <p class="project-description">a nice landing page for adobe.</p>
+                    <div class="project-tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Stripe API</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="https://youssefobunit.github.io/adobe/" class="btn-link">View project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('asset/images/project-3.svg'); background-size: cover; background-position: center;">
+                    <div class="project-overlay">
+                        <p>Real-time Collaboration for Team Productivity</p>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">TaskFlow Manager</h3>
+                    <p class="project-description">responsive NFT marketplace with user authentication and smart contract integration.</p>
+                    <div class="project-tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">WebSocket</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                    <a href="https://youssef6bounit.github.io/NFT/" class="btn-link">View project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get In <span class="title-accent">Touch</span></h2>
+        </div>
+        <div class="contact-content">
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required class="form-input"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+
+            <div class="social-links">
+                <h3>Follow Me On</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/youssefobunit" class="social-icon">
+                        <span><i class="fa-brands fa-square-github"></i></span>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61587291055470" class="social-icon">
+                        <span><i class="fa-brands fa-facebook"></i></span>
+                    </a>
+                    <a href="https://www.instagram.com/hafssa2013work/" class="social-icon">
+                        <span><i class="fa-brands fa-instagram"></i></span>
+                    </a>
+                    <a href="https://x.com/youssefbounit55" class="social-icon">
+                        <span><i class="fa-brands fa-x-twitter"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="asset/js/main.js"></script>
+</body>
+</html>
